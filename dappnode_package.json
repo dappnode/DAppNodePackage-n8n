@@ -45,7 +45,7 @@
   "upstream": [
     {
       "repo": "n8n-io/n8n",
-      "version": "n8n@3.6.5",
+      "version": "n8n@3.7.4",
       "arg": "UPSTREAM_VERSION"
     }
   ],
